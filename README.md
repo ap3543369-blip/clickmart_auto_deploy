@@ -818,3 +818,5 @@ git commit -m "Fix media image URL in serializer"
 git push origin main
 ```
 5. Test again.
+#   c l i c k m a r t _ a u t o _ d e p l o y  
+ 
